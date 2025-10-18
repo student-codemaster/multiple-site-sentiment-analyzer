@@ -1,0 +1,22 @@
+# requirements.txt
+tweepy==4.15.0
+praw==7.7.0
+google-api-python-client==2.70.0
+google-auth-oauthlib==1.0.0
+pandas==2.1.0
+numpy==1.26.0
+scikit-learn==1.2.2
+matplotlib==3.7.2
+seaborn==0.12.2
+nltk==3.8.1
+spacy==3.6.0
+emoji==2.2.0
+langdetect==1.0.9
+transformers==4.33.0
+torch==2.2.0
+tokenizers==0.14.3
+tqdm==4.66.1
+streamlit==1.30.0
+gensim==4.3.1
+beautifulsoup4==4.12.2
+requests==2.31.0
